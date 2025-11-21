@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typography – Madhu Design System</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@400;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/type.css" />
+</head>
+
+<body>
+  <!-- same sidebar layout as index -->
+  <!-- mobile navbar -->
+  <nav class="navbar navbar-light bg-surface border-bottom-0 sticky-top">
+    <button class="navbar-toggler d-block d-md-none navbar-height" type="button" data-bs-toggle="offcanvas"
+      data-bs-target="#sidebar" aria-controls="sidebar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </nav>
+
+  <!-- offcanvas -->
+  <div class="offcanvas offcanvas-start bg-surface d-md-block" tabindex="-1" id="sidebar"
+    aria-labelledby="sidebarLabel">
+    <div class="offcanvas-header">
+      <button type="button" class="btn-close text-reset close-sidebar" data-bs-dismiss="offcanvas"
+        aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-header logo-container">
+      <a href="../index.html">
+        <div class="logo-wrapper">
+          <img src="../images/stacked_color.svg" alt="Madhu logo" class="logo-img" />
+        </div>
+      </a>
+    </div>
+
+    <div class="offcanvas-body">
+      <ul class="nav flex-column list-unstyled ps-0">
+        <li class="mb-1">
+          <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0" data-bs-toggle="collapse"
+            data-bs-target="#foundations-collapse" aria-expanded="true">
+            Foundations
+          </button>
+          <div class="collapse show" id="foundations-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li>
+                <a href="#" class="link-dark d-inline-flex text-decoration-none rounded active">Typography</a>
+              </li>
+              <li><a href="color.html" class="link-dark d-inline-flex text-decoration-none rounded">Color</a></li>
+              <li><a href="logo.html" class="link-dark d-inline-flex text-decoration-none rounded">Logo</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="mb-1">
+          <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+            data-bs-toggle="collapse" data-bs-target="#components-collapse" aria-expanded="false">
+            Components
+          </button>
+          <div class="collapse" id="components-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><span class="text-muted">Buttons</span></li>
+              <li><span class="text-muted">Cards</span></li>
+              <li><span class="text-muted">Navigation</span></li>
+              <li><span class="text-muted">Footer</span></li>
+            </ul>
+          </div>
+        </li>
+        <li class="mb-1">
+          <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+            data-bs-toggle="collapse" data-bs-target="#patterns-collapse" aria-expanded="false">
+            Page Patterns
+          </button>
+          <div class="collapse" id="patterns-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><span class="text-muted">Homepage</span></li>
+              <li><span class="text-muted">Case Study</span></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+<!-- Desktop sidebar + content -->
+  <div class="container-fluid">
+    <div class="row">
+
+      <!-- Desktop sidebar -->
+      <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-none d-md-block bg-surface sidebar shadow-sm">
+        <div class="position-sticky vh-100">
+          <div class="pt-3">
+            <a href="../index.html">
+              <div class="logo-wrapper">
+                <img src="../images/stacked_color.svg" alt="Madhu logo" class="logo-img">
+              </div>
+            </a>
+
+            <ul class="nav flex-column list-unstyled ps-0">
+              <!-- Foundations -->
+              <li class="mb-1">
+                <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#foundations-collapse-desktop"
+                        aria-expanded="true">
+                  Foundations
+                </button>
+                <div class="collapse show" id="foundations-collapse-desktop">
+                  <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                    <li><a href="type.html" class="link-dark d-inline-flex text-decoration-none rounded active">Typography</a></li>
+                    <li><a href="color.html" class="link-dark d-inline-flex text-decoration-none rounded">Color</a></li>
+                    <li><a href="logo.html" class="link-dark d-inline-flex text-decoration-none rounded">Logo</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <!-- Components -->
+              <li class="mb-1">
+                <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                        data-bs-toggle="collapse" data-bs-target="#components-collapse-desktop" aria-expanded="false">
+                  Components
+                </button>
+                <div class="collapse" id="components-collapse-desktop">
+                  <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                    <li><a href="../components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Buttons</a></li>
+                    <li><a href="../components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Cards</a></li>
+                    <li><a href="../components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Navigation</a></li>
+                    <li><a href="../components/component4.html" class="link-dark d-inline-flex text-decoration-none rounded">Footer</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <!-- Patterns -->
+              <li class="mb-1">
+                <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                        data-bs-toggle="collapse" data-bs-target="#patterns-collapse-desktop" aria-expanded="false">
+                  Page Patterns
+                </button>
+                <div class="collapse" id="patterns-collapse-desktop">
+                  <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                    <li><a href="../patterns/page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
+                    <li><a href="../patterns/page2.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study</a></li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+
+          </div>
+        </div>
+      </nav>
+
+      <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+        <div class="container my-5">
+          <!-- header -->
+          <div class="row mb-4">
+            <div class="col typeface-info">
+              <h2>
+                <span class="playfair">Playfair Display</span> &
+                <span class="lato-label">Lato</span>
+              </h2>
+              <p class="mt-3">
+                <strong>Scale:</strong> 1.333 – Perfect Fourth<br />
+                <strong>Base Size:</strong> 16px (100% = 1em)
+              </p>
+            </div>
+          </div>
+
+          <!-- H1 -->
+          <div class="row">
+            <div class="col-md-6">
+              <h1>Heading 1</h1>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ullam blanditiis cupiditate alias eveniet
+                porro sed laborum pariatur quisquam, sunt sit deleniti dolore sequi.</p>
+            </div>
+            <div class="col-lg-5 offset-lg-1 font-info">
+              <p>
+                font-family: 'Playfair Display', serif;<br />
+                font-size: 4.209em;<br />
+                font-weight: 400;<br />
+                font-style: normal;<br />
+                color: #0E4D8D;
+              </p>
+            </div>
+            <hr class="my-4" />
+          </div>
+
+          <!-- H2 -->
+          <div class="row">
+            <div class="col-md-6">
+              <h2>Heading 2</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ullam blanditiis cupiditate alias eveniet
+                porro sed laborum pariatur quisquam.</p>
+            </div>
+            <div class="col-lg-5 offset-lg-1 font-info">
+              <p>
+                font-family: 'Playfair Display', serif;<br />
+                font-size: 3.157em;<br />
+                font-weight: 500;<br />
+                font-style: normal;<br />
+                color: #0E4D8D;
+              </p>
+            </div>
+            <hr class="my-4" />
+          </div>
+
+          <!-- H3 -->
+          <div class="row">
+            <div class="col-md-6">
+              <h3>Heading 3</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ullam blanditiis cupiditate alias eveniet
+                porro sed laborum pariatur quisquam.</p>
+            </div>
+            <div class="col-lg-5 offset-lg-1 font-info">
+              <p>
+                font-family: 'Playfair Display', serif;<br />
+                font-size: 2.369em;<br />
+                font-weight: 600;<br />
+                font-style: normal;<br />
+                color: #0E4D8D;
+              </p>
+            </div>
+            <hr class="my-4" />
+          </div>
+
+          <!-- H4 -->
+          <div class="row">
+            <div class="col-md-6">
+              <h4>Heading 4</h4>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ullam blanditiis cupiditate alias eveniet
+                porro sed laborum pariatur quisquam.</p>
+            </div>
+            <div class="col-lg-5 offset-lg-1 font-info">
+              <p>
+                font-family: 'Playfair Display', serif;<br />
+                font-size: 1.777em;<br />
+                font-weight: 500;<br />
+                font-style: italic;<br />
+                color: #0E4D8D;
+              </p>
+            </div>
+            <hr class="my-4" />
+          </div>
+
+          <!-- Body -->
+          <div class="row">
+            <div class="col-md-6">
+              <p>Body Text</p>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ullam blanditiis cupiditate alias eveniet
+                porro sed laborum pariatur quisquam, sunt sit deleniti dolore sequi.</p>
+            </div>
+            <div class="col-lg-5 offset-lg-1 font-info">
+              <p>
+                font-family: 'Lato', sans-serif;<br />
+                font-size: 1em;<br />
+                font-weight: 400;<br />
+                font-style: normal;<br />
+                color: #4D5761;
+              </p>
+            </div>
+            <hr class="my-4" />
+          </div>
+
+          <!-- Small -->
+          <div class="row">
+            <div class="col-md-6 small-text">
+              <p>Small Body Text</p>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ullam blanditiis cupiditate alias eveniet
+                porro sed laborum pariatur quisquam.</p>
+            </div>
+            <div class="col-lg-5 offset-lg-1 font-info">
+              <p>
+                font-family: 'Lato', sans-serif;<br />
+                font-size: 0.875em;<br />
+                font-weight: 400;<br />
+                font-style: normal;<br />
+                color: #8D8D8D;
+              </p>
+            </div>
+            <hr class="my-4" />
+          </div>
+
+          <!-- Emphasis -->
+          <div class="row">
+            <div class="col-md-6">
+              <p><strong>Emphasized Text</strong></p>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ullam blanditiis cupiditate
+                <strong>alias eveniet porro sed laborum</strong> pariatur quisquam.</p>
+            </div>
+            <div class="col-lg-5 offset-lg-1 font-info">
+              <p>
+                font-family: 'Lato', sans-serif;<br />
+                font-size: 1em;<br />
+                font-weight: 700;<br />
+                font-style: normal;<br />
+                color: #4D5761;
+              </p>
+            </div>
+            <hr class="my-4" />
+          </div>
+
+          <!-- Links -->
+          <div class="row">
+            <div class="col-md-6">
+              <p><a href="#" class="inline-link">Inline Link</a></p>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                <a href="#" class="inline-link">Omnis ullam blanditiis</a> cupiditate alias eveniet.</p>
+            </div>
+            <div class="col-lg-5 offset-lg-1 font-info">
+              <p>
+                font-family: 'Lato', sans-serif;<br />
+                font-size: 1em;<br />
+                font-weight: 600;<br />
+                color: #FF4E1A;<br />
+                text-decoration: underline;<br /><br />
+                <strong>Hover</strong><br />
+                color: #000000;<br />
+                text-decoration: none;
+              </p>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,74 @@
+/* BASE BUTTON STYLE */
+button {
+  padding: 10px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'Lato', sans-serif;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  border: none;
+}
+
+/* -------------------------------------- */
+/* FILLED BUTTONS */
+/* -------------------------------------- */
+
+/* Primary Filled */
+.btn-primary-filled {
+  background-color: #0E4D8D;
+  color: #FFFFFF;
+}
+.btn-primary-filled:hover {
+  background-color: #0B3F74;
+}
+.btn-primary-filled:active {
+  background-color: #082F56;
+}
+
+/* Secondary Filled */
+.btn-secondary-filled {
+  background-color: #4D5761;
+  color: #FFFFFF;
+}
+.btn-secondary-filled:hover {
+  background-color: #3D454D;
+}
+.btn-secondary-filled:active {
+  background-color: #2E3439;
+}
+
+/* -------------------------------------- */
+/* OUTLINE BUTTONS */
+/* -------------------------------------- */
+
+.btn-primary-outline {
+  background: transparent;
+  border: 2px solid #0E4D8D;
+  color: #0E4D8D;
+}
+.btn-primary-outline:hover {
+  background: #0E4D8D;
+  color: #FFFFFF;
+}
+.btn-primary-outline:active {
+  background: #082F56;
+  border-color: #082F56;
+  color: #FFFFFF;
+}
+
+/* Secondary Outline */
+.btn-secondary-outline {
+  background: transparent;
+  border: 2px solid #4D5761;
+  color: #4D5761;
+}
+.btn-secondary-outline:hover {
+  background: #4D5761;
+  color: #FFFFFF;
+}
+.btn-secondary-outline:active {
+  background: #2E3439;
+  border-color: #2E3439;
+  color: #FFFFFF;
+}

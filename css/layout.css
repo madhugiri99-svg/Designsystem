@@ -1,0 +1,166 @@
+/* Base colors from your palette */
+:root {
+  --primary: #0E4D8D;
+  --secondary: #4D5761;
+  --light-grey: #8D8D8D;
+  --surface: #E9E9E9;
+  --annotation: #FF4E1A;
+}
+
+/* Global layout + body */
+
+html,
+body {
+  min-height: 100vh;
+  min-width: 500px;
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--secondary);
+  background-color: var(--surface);
+}
+
+/* Navbar */
+
+.navbar {
+  padding-left: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: var(--surface) !important;
+}
+
+.navbar-height {
+  margin: 0.5rem 0;
+}
+
+.navbar-toggler {
+  background-color: var(--secondary);
+  border-radius: 0.75rem;
+  border: 2px solid var(--surface) !important;
+  padding: 6px 8px;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* Offcanvas / sidebar */
+
+.bg-surface {
+  background-color: var(--surface) !important;
+}
+
+.offcanvas,
+.offcanvas-md,
+.offcanvas-sm {
+  --bs-offcanvas-width: 250px;
+}
+
+.offcanvas-header,
+#sidebarMenu img {
+  display: block;
+  max-width: 80%;
+  height: auto;
+  margin: 10px auto;
+  padding: 5px;
+  border-radius: 8px;
+}
+
+/* Close button */
+
+.offcanvas-header .btn-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 1.5rem;
+  height: 1.5rem;
+  background: none !important;
+  opacity: 1 !important;
+}
+
+#sidebarMenu {
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05) !important;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  overflow-y: auto;
+  z-index: 1030;
+}
+
+/* Logo */
+
+.logo-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 160px;
+  height: 160px;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.logo-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Sidebar buttons */
+
+.btn-toggle {
+  margin-top: 10px;
+  padding: 0.5rem 0.5rem;
+  font-weight: 600;
+  color: var(--secondary);
+  background-color: transparent;
+  display: block;
+  width: 100%;
+  text-align: left;
+  border-bottom: 1px solid #d3d0d0 !important;
+  border-radius: 0 !important;
+}
+
+.btn-toggle:hover {
+  color: var(--annotation) !important;
+}
+
+/* Sidebar links */
+
+.btn-toggle-nav a {
+  padding: 0.5rem 0.75rem;
+  margin-top: 0.125rem;
+  margin-left: 1.25rem;
+  color: var(--secondary) !important;
+  font-weight: 600;
+  display: block;
+  border-bottom: 1px solid #d3d0d0;
+  border-radius: 0 !important;
+}
+
+.btn-toggle-nav a:hover {
+  color: var(--annotation) !important;
+}
+
+/* Active link */
+
+.btn-toggle-nav a.active {
+  font-weight: 700;
+  color: var(--annotation) !important;
+}
+
+/* Main content text utility */
+
+.primary-text {
+  color: var(--primary);
+}
+
+/* For nav responsiveness */
+
+@media (min-width: 768px) {
+  .navbar-toggler {
+    display: none;
+  }
+}

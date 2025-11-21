@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Palette – Madhu Design System</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Your shared styles -->
+  <link href="../css/layout.css" rel="stylesheet">
+  <link href="../css/type.css" rel="stylesheet">
+  <!-- Color-page styles -->
+  <link href="../css/color.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Top navbar (mobile) -->
+  <nav class="navbar navbar-light bg-surface border-bottom-0 sticky-top">
+    <button class="navbar-toggler d-block d-md-none navbar-height" type="button" data-bs-toggle="offcanvas"
+      data-bs-target="#sidebar" aria-controls="sidebar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </nav>
+
+  <!-- Offcanvas (mobile sidebar) -->
+  <div class="offcanvas offcanvas-start bg-surface d-md-block" tabindex="-1" id="sidebar"
+    aria-labelledby="sidebarLabel">
+
+    <div class="offcanvas-header">
+      <button type="button" class="btn-close text-reset close-sidebar" data-bs-dismiss="offcanvas"
+        aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-header logo-container">
+      <a href="../index.html">
+        <div class="logo-wrapper">
+          <img src="../images/stacked_color.svg" alt="Logo" class="logo-img">
+        </div>
+      </a>
+    </div>
+
+    <div class="offcanvas-body">
+      <ul class="nav flex-column list-unstyled ps-0">
+        <li class="mb-1">
+          <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0" data-bs-toggle="collapse"
+            data-bs-target="#foundations-collapse" aria-expanded="true">
+            Foundations
+          </button>
+
+          <div class="collapse show" id="foundations-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="type.html" class="link-dark d-inline-flex text-decoration-none rounded">Typography</a></li>
+              <li>
+                <a href="#" class="link-dark d-inline-flex text-decoration-none rounded active">
+                  Color
+                </a>
+              </li>
+              <li><a href="logo.html" class="link-dark d-inline-flex text-decoration-none rounded">Logo</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="mb-1">
+          <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+            data-bs-toggle="collapse" data-bs-target="#components-collapse" aria-expanded="false">
+            Components
+          </button>
+
+          <div class="collapse" id="components-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="../components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Buttons</a></li>
+              <li><a href="../components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Cards</a></li>
+              <li><a href="../components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Navigation</a></li>
+              <li><a href="../components/component4.html" class="link-dark d-inline-flex text-decoration-none rounded">Footer</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="mb-1">
+          <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+            data-bs-toggle="collapse" data-bs-target="#patterns-collapse" aria-expanded="false">
+            Page Patterns
+          </button>
+
+          <div class="collapse" id="patterns-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="patterns/page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
+              <li><a href="patterns/page2.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study</a></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container-fluid">
+    <div class="row">
+
+      <!-- Desktop sidebar -->
+      <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-none d-md-block bg-surface sidebar shadow">
+        <div class="position-sticky vh-100">
+          <div class="pt-3">
+            <a href="../index.html">
+              <div class="logo-wrapper">
+                <img src="../images/stacked_color.svg" alt="Logo" class="logo-img">
+              </div>
+            </a>
+
+            <ul class="nav flex-column list-unstyled ps-0">
+              <li class="mb-1">
+                <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0"
+                  data-bs-toggle="collapse" data-bs-target="#foundations-collapse-desktop" aria-expanded="true">
+                  Foundations
+                </button>
+
+                <div class="collapse show" id="foundations-collapse-desktop">
+                  <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                    <li><a href="type.html" class="link-dark d-inline-flex text-decoration-none rounded">Typography</a></li>
+                    <li>
+                      <a href="#" class="link-dark d-inline-flex text-decoration-none rounded active">
+                        Color
+                      </a>
+                    </li>
+                    <li><a href="logo.html" class="link-dark d-inline-flex text-decoration-none rounded">Logo</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="mb-1">
+                <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                  data-bs-toggle="collapse" data-bs-target="#components-collapse-desktop" aria-expanded="false">
+                  Components
+                </button>
+
+                <div class="collapse" id="components-collapse-desktop">
+                  <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                    <li><a href="../components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Buttons</a></li>
+                    <li><a href="../components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Cards</a></li>
+                    <li><a href="../components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Navigation</a></li>
+                    <li><a href="../components/component4.html" class="link-dark d-inline-flex text-decoration-none rounded">Footer</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="mb-1">
+                <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                  data-bs-toggle="collapse" data-bs-target="#patterns-collapse-desktop" aria-expanded="false">
+                  Page Patterns
+                </button>
+                <div class="collapse" id="patterns-collapse-desktop">
+                  <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                    <li><a href="patterns/page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
+                    <li><a href="patterns/page2.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study</a></li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+
+          </div>
+        </div>
+      </nav>
+
+      <!-- MAIN CONTENT -->
+      <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+
+        <div class="container-fluid overflow-auto py-4">
+
+          <!-- Page title -->
+          <div class="row">
+            <div class="col-12">
+              <h1 class="text-center">Color Palette</h1>
+            </div>
+          </div>
+
+          <!-- PRIMARY BLUE -->
+          <div class="row mb-5 mt-4">
+            <div class="col-12">
+              <h2 class="section-header">Primary Color – Blue</h2>
+              <p>Use as the primary branding color for components and visual elements. Use the darkest shade for large
+                headers and emphasis text, such as quotes.</p>
+            </div>
+
+            <div class="col-12">
+              <h5 class="palette-subheading">Shades</h5>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-primary1"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 0A3A6B</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-primary2"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 0E4D8D</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-primary3"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 2E6DAC</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-primary4"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 6F9ED0</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ACCENT ORANGE -->
+          <div class="row mb-5">
+            <div class="col-12">
+              <h2 class="section-header">Accent Color – Orange</h2>
+              <p>Use as the secondary branding color to bring accents and emphasis in components and visual elements.</p>
+            </div>
+
+            <div class="col-12">
+              <h5 class="palette-subheading">Shades</h5>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-accent1"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: C63B11</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-accent2"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: FF4E1A</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-accent3"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: FF7A50</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-accent4"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: FFA885</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- NEUTRAL / SECONDARY -->
+          <div class="row mb-5">
+            <div class="col-12">
+              <h2 class="section-header">Neutral Color – Secondary</h2>
+              <p>Use as a neutral color for secondary content, supporting materials, and visual elements.</p>
+            </div>
+
+            <div class="col-12">
+              <h5 class="palette-subheading">Shades</h5>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-neutral1"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 353C43</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-neutral2"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 4D5761</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-neutral3"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 6C7580</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-neutral4"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 8F97A1</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BORDER / GRAY -->
+          <div class="row mb-5">
+            <div class="col-12">
+              <h2 class="section-header">Border Color – Gray</h2>
+              <p>Use for border elements, including components, section dividers, and subtle drop shadows.</p>
+            </div>
+
+            <div class="col-12">
+              <h5 class="palette-subheading">Shades</h5>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-border1"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: D3D0D0</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-border2"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: DCD9D9</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-border3"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: E5E3E3</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-border4"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: F6F6F6</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TEXT COLORS -->
+          <div class="row mb-5">
+            <div class="col-12">
+              <h2 class="section-header">Text Colors</h2>
+              <p>
+                Use <code>#090E13</code> for Header 1 and Header 2,
+                <code>#3A3E42</code> for Header 3, Header 4, and Header 5,
+                <code>#6B6E71</code> for body text, and <code>#FAFAFA</code> for all
+                text on dark backgrounds.
+              </p>
+            </div>
+
+            <div class="col-12">
+              <h5 class="palette-subheading">Shades</h5>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-text1"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 090E13</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-text2"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 3A3E42</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-text3"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: 6B6E71</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 py-2">
+              <div class="card palette-card shadow-sm">
+                <div class="color-palette color-text4"></div>
+                <div class="card-body text-center">
+                  <h6 class="card-title">HEX: FAFAFA</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </main>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

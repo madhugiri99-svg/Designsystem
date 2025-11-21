@@ -1,0 +1,130 @@
+/* Page layout tweaks for the palette page */
+
+h1 {
+  text-align: center;
+}
+
+/* Section headings on this page */
+.section-header {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  font-size: 1.8rem;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.palette-subheading {
+  font-family: "Playfair Display", serif;
+  font-size: 1.2rem;
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Cards that contain each color block + hex */
+.palette-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Top color block inside the card */
+.color-palette {
+  height: 120px;
+  border-radius: 12px 12px 0 0;
+}
+
+/* PRIMARY – BLUE SHADES */
+.color-primary1 {
+  background-color: #0A3A6B;
+}
+
+.color-primary2 {
+  background-color: #0E4D8D; /* main primary */
+}
+
+.color-primary3 {
+  background-color: #2E6DAC;
+}
+
+.color-primary4 {
+  background-color: #6F9ED0;
+}
+
+/* ACCENT – ORANGE SHADES */
+.color-accent1 {
+  background-color: #C63B11;
+}
+
+.color-accent2 {
+  background-color: #FF4E1A; /* main accent */
+}
+
+.color-accent3 {
+  background-color: #FF7A50;
+}
+
+.color-accent4 {
+  background-color: #FFA885;
+}
+
+/* NEUTRAL – SECONDARY SHADES */
+.color-neutral1 {
+  background-color: #353C43;
+}
+
+.color-neutral2 {
+  background-color: #4D5761; /* main neutral */
+}
+
+.color-neutral3 {
+  background-color: #6C7580;
+}
+
+.color-neutral4 {
+  background-color: #8F97A1;
+}
+
+/* BORDER GRAYS */
+.color-border1 {
+  background-color: #D3D0D0;
+}
+
+.color-border2 {
+  background-color: #DCD9D9;
+}
+
+.color-border3 {
+  background-color: #E5E3E3;
+}
+
+.color-border4 {
+  background-color: #F6F6F6;
+}
+
+/* TEXT COLORS */
+.color-text1 {
+  background-color: #090E13;
+}
+
+.color-text2 {
+  background-color: #3A3E42;
+}
+
+.color-text3 {
+  background-color: #6B6E71;
+}
+
+.color-text4 {
+  background-color: #FAFAFA;
+  border: 1px solid #D3D0D0; /* so the white swatch shows on white background */
+}
+
+/* Card text */
+.palette-card .card-body {
+  background-color: #ffffff;
+}
+
+.palette-card .card-title {
+  font-family: "Lato", sans-serif;
+  font-size: 0.9rem;
+  margin: 0;
+}

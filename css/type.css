@@ -1,0 +1,96 @@
+/* Headings use Playfair, body uses Lato */
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #0E4D8D;
+}
+
+h1 {
+  font-size: 4.209em;
+  font-weight: 400;
+}
+
+h2 {
+  font-size: 3.157em;
+}
+
+h3 {
+  font-size: 2.369em;
+}
+
+h4 {
+  font-size: 1.777em;
+  font-style: italic;
+}
+
+h5 {
+  font-size: 1.333em;
+}
+
+p {
+  font-family: "Lato", sans-serif;
+  font-size: 1em;
+  font-weight: 400;
+  color: #4D5761;
+}
+
+.small-text {
+  font-size: 0.875em;
+  color: #8D8D8D;
+}
+
+strong {
+  font-weight: 700;
+  color: #4D5761;
+}
+
+/* Links */
+
+.inline-link,
+a {
+  font-family: "Lato", sans-serif;
+  font-size: 1em;
+  font-weight: 600;
+  color: #FF4E1A;
+  text-decoration: underline;
+  text-decoration-thickness: 0.1em;
+  text-decoration-color: currentColor;
+}
+
+.inline-link:hover,
+a:hover {
+  color: #000000;
+  text-decoration: none;
+}
+
+/* Type page header labels */
+
+.typeface-info {
+  text-align: center;
+}
+
+.typeface-info .playfair {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+}
+
+.typeface-info .lato-label {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+}
+
+.font-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: "Lato", monospace;
+  font-size: 0.9rem;
+  color: #4D5761;
+  line-height: 1.4;
+}

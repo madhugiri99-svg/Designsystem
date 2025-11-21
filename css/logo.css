@@ -1,0 +1,63 @@
+/* Logo page specific styles */
+
+/* Section heading */
+.section-header {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  font-size: 1.7rem;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Card container */
+.logo-card {
+  background-color: #F4F5F3;            /* minty surface */
+  border-radius: 0;
+  border: 1px solid #DCD9D9;
+}
+
+/* Top image area inside card */
+.logo-card-image-wrapper {
+  padding: 1.5rem;
+  background-color: #FDFDFD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Black background for inverse logos */
+.logo-card-image-dark {
+  background-color: #000000;
+}
+
+/* Keep logos responsive but not huge */
+.logo-card img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Favicon sizing */
+.favicon-wrapper {
+  padding: 1.5rem;
+}
+
+.favicon-img {
+  max-width: 72px;
+}
+
+/* Card text */
+.logo-card .card-body {
+  background-color: #FFFFFF;
+}
+
+.logo-card .card-title {
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem;
+  margin-bottom: 0.35rem;
+}
+
+.logo-card .card-text {
+  font-family: "Lato", sans-serif;
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
