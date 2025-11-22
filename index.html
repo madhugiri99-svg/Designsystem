@@ -23,76 +23,78 @@
 </head>
 
 <body>
-  <!-- Mobile top bar -->
+<!-- Top navbar (mobile) -->
   <nav class="navbar navbar-light bg-surface border-bottom-0 sticky-top">
     <button class="navbar-toggler d-block d-md-none navbar-height" type="button" data-bs-toggle="offcanvas"
-            data-bs-target="#sidebar" aria-controls="sidebar">
+      data-bs-target="#sidebar" aria-controls="sidebar">
       <span class="navbar-toggler-icon"></span>
     </button>
   </nav>
 
-  <!-- Mobile offcanvas sidebar -->
+  <!-- Offcanvas (mobile sidebar) -->
   <div class="offcanvas offcanvas-start bg-surface d-md-block" tabindex="-1" id="sidebar"
-       aria-labelledby="sidebarLabel">
+    aria-labelledby="sidebarLabel">
 
     <div class="offcanvas-header">
       <button type="button" class="btn-close text-reset close-sidebar" data-bs-dismiss="offcanvas"
-              aria-label="Close"></button>
+        aria-label="Close"></button>
     </div>
 
     <div class="offcanvas-header logo-container">
       <a href="../index.html">
         <div class="logo-wrapper">
-          <img src="../images/stacked_color.svg" alt="Madhu logo" class="logo-img">
+          <img src="images/stacked_color.svg" alt="Logo" class="logo-img">
         </div>
       </a>
     </div>
 
     <div class="offcanvas-body">
       <ul class="nav flex-column list-unstyled ps-0">
-        <!-- Foundations -->
         <li class="mb-1">
-          <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0"
-                  data-bs-toggle="collapse"
-                  data-bs-target="#foundations-collapse"
-                  aria-expanded="true">
+          <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0" data-bs-toggle="collapse"
+            data-bs-target="#foundations-collapse" aria-expanded="true">
             Foundations
           </button>
+
           <div class="collapse show" id="foundations-collapse">
             <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
               <li><a href="type.html" class="link-dark d-inline-flex text-decoration-none rounded">Typography</a></li>
-              <li><a href="color.html" class="link-dark d-inline-flex text-decoration-none rounded">Color</a></li>
+              <li>
+                <a a href="color.html" class="link-dark d-inline-flex text-decoration-none rounded">
+                  Color
+                </a>
+              </li>
               <li><a href="logo.html" class="link-dark d-inline-flex text-decoration-none rounded">Logo</a></li>
             </ul>
           </div>
         </li>
 
-        <!-- Components -->
         <li class="mb-1">
           <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
-                  data-bs-toggle="collapse" data-bs-target="#components-collapse" aria-expanded="false">
+            data-bs-toggle="collapse" data-bs-target="#components-collapse" aria-expanded="false">
             Components
           </button>
+
           <div class="collapse" id="components-collapse">
             <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
-              <li><a href="../components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Buttons</a></li>
-              <li><a href="../components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Cards</a></li>
-              <li><a href="../components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Navigation</a></li>
-              <li><a href="../components/component4.html" class="link-dark d-inline-flex text-decoration-none rounded">Footer</a></li>
+              <li><a href="components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Buttons</a></li>
+              <li><a href="components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Cards</a></li>
+              <li><a href="components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Navigation</a></li>
+              <li><a href="components/component4.html" class="link-dark d-inline-flex text-decoration-none rounded">Footer</a></li>
             </ul>
           </div>
         </li>
 
-        <!-- Page patterns -->
         <li class="mb-1">
           <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
-                  data-bs-toggle="collapse" data-bs-target="#patterns-collapse" aria-expanded="false">
+            data-bs-toggle="collapse" data-bs-target="#patterns-collapse" aria-expanded="false">
             Page Patterns
           </button>
+
           <div class="collapse" id="patterns-collapse">
             <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
-              <li><a href="../patterns/page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
-              <li><a href="../patterns/page2.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study</a></li>
+              <li><a href="patterns/page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
+              <li><a href="patterns/page2.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study</a></li>
             </ul>
           </div>
         </li>
@@ -100,64 +102,64 @@
     </div>
   </div>
 
-  <!-- Desktop sidebar + content -->
   <div class="container-fluid">
     <div class="row">
 
       <!-- Desktop sidebar -->
-      <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-none d-md-block bg-surface sidebar shadow-sm">
+      <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-none d-md-block bg-surface sidebar shadow">
         <div class="position-sticky vh-100">
           <div class="pt-3">
             <a href="../index.html">
               <div class="logo-wrapper">
-                <img src="../images/stacked_color.svg" alt="Madhu logo" class="logo-img">
+                <img src="images/stacked_color.svg" alt="Logo" class="logo-img">
               </div>
             </a>
 
             <ul class="nav flex-column list-unstyled ps-0">
-              <!-- Foundations -->
               <li class="mb-1">
                 <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#foundations-collapse-desktop"
-                        aria-expanded="true">
+                  data-bs-toggle="collapse" data-bs-target="#foundations-collapse-desktop" aria-expanded="true">
                   Foundations
                 </button>
+
                 <div class="collapse show" id="foundations-collapse-desktop">
                   <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
                     <li><a href="type.html" class="link-dark d-inline-flex text-decoration-none rounded">Typography</a></li>
-                    <li><a href="color.html" class="link-dark d-inline-flex text-decoration-none rounded">Color</a></li>
+                    <li>
+                      <a a href="color.html" class="link-dark d-inline-flex text-decoration-none rounded">
+                        Color
+                      </a>
+                    </li>
                     <li><a href="logo.html" class="link-dark d-inline-flex text-decoration-none rounded">Logo</a></li>
                   </ul>
                 </div>
               </li>
 
-              <!-- Components -->
               <li class="mb-1">
                 <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
-                        data-bs-toggle="collapse" data-bs-target="#components-collapse-desktop" aria-expanded="false">
+                  data-bs-toggle="collapse" data-bs-target="#components-collapse-desktop" aria-expanded="false">
                   Components
                 </button>
+
                 <div class="collapse" id="components-collapse-desktop">
                   <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
-                    <li><a href="../components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Buttons</a></li>
-                    <li><a href="../components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Cards</a></li>
-                    <li><a href="../components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Navigation</a></li>
-                    <li><a href="../components/component4.html" class="link-dark d-inline-flex text-decoration-none rounded">Footer</a></li>
+                    <li><a href="components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Buttons</a></li>
+                    <li><a href="components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Cards</a></li>
+                    <li><a href="components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Navigation</a></li>
+                    <li><a href="components/component4.html" class="link-dark d-inline-flex text-decoration-none rounded">Footer</a></li>
                   </ul>
                 </div>
               </li>
 
-              <!-- Patterns -->
               <li class="mb-1">
                 <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
-                        data-bs-toggle="collapse" data-bs-target="#patterns-collapse-desktop" aria-expanded="false">
+                  data-bs-toggle="collapse" data-bs-target="#patterns-collapse-desktop" aria-expanded="false">
                   Page Patterns
                 </button>
                 <div class="collapse" id="patterns-collapse-desktop">
                   <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
-                    <li><a href="../patterns/page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
-                    <li><a href="../patterns/page2.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study</a></li>
+                    <li><a href="patterns/page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
+                    <li><a href="patterns/page2.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study</a></li>
                   </ul>
                 </div>
               </li>
@@ -193,10 +195,10 @@
               <h5>Components</h5>
               <p>Reusable interface elements:</p>
               <ul>
-                <li>Buttons</li>
-                <li>Cards</li>
-                <li>Navigation</li>
-                <li>Footer</li>
+                 <li><a href="components/component1.html" class="inline-link">Buttons</a></li>
+                <li><a href="components/component2.html" class="inline-link">Cards</a></li>
+                <li><a href="components/component3.html" class="inline-link">Navigation</a></li>
+                <li><a href="components/component4.html" class="inline-link">Footer</a></li>
               </ul>
 
               <h5>Page Patterns</h5>
@@ -217,4 +219,5 @@
 </body>
 
 </html>
+
 
